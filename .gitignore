@@ -10,12 +10,9 @@ frontend/dist/
 frontend/.vite/
 
 # Environment
-.env
-.env.local
 .env.*.local
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -27,3 +24,5 @@ Thumbs.db
 
 # Test snapshots (optional - uncomment if you don't want to commit these)
 # **/test_snapshots/
+config.bat
+node_modules
